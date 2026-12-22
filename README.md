@@ -135,4 +135,4 @@ keeps the evidence chain visible so readers can evaluate the work themselves.
 
 ## License
 
-Finance OSINT is licensed under the Apache License, Version 2.0. See `LICENSE`.
+Finance OSINT is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See `LICENSE`.
