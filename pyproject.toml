@@ -5,9 +5,6 @@ description = "Community-driven finance OSINT research database."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.11"
-classifiers = [
-  "License :: OSI Approved :: Apache Software License",
-]
 dependencies = [
   "jsonschema>=4.21",
   "PyYAML>=6.0",
